@@ -1,7 +1,6 @@
 package Productos;
 
-// Clase padre abstracta: define lo común a todos los productos del catálogo.
-// Cada subclase sobrescribe calcularPrecio() y detalle() a su manera.
+
 public abstract class Producto {
     private String nombre;
     private double precioBase;
@@ -34,13 +33,11 @@ public abstract class Producto {
         stock = stock - cantidad;
     }
 
-    // Cada tipo de producto calcula su precio con su propia regla
+    
     public abstract double calcularPrecio();
-
-    // Cada tipo de producto describe sus características propias
+ 
     public abstract String detalle();
 
-    // Cada tipo de producto ofrece solo las técnicas de personalización que admite
     public abstract String[] tecnicasDisponibles();
 
     public String toString() {
@@ -50,6 +47,6 @@ public abstract class Producto {
         } else {
             disponibilidad = "Agotado";
         }
-        return String.format("%-14s %-30s $%,9.0f  %s", nombre, detalle(), calcularPrecio(), disponibilidad);
+        return String.format("%-16s %-30s $%,9.0f  %s", nombre, detalle(), calcularPrecio(), disponibilidad);
     }
 }
