@@ -35,4 +35,10 @@ public class Textil extends Producto {
     public String[] tecnicasDisponibles() {
         return new String[] {"Serigrafia", "DTF", "Sublimación"};
     }
+    @Override
+    public String categoria() { return "Textil"; }
+
+    @Override
+    public String variante() { return tela; }
 }
+

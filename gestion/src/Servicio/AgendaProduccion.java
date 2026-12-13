@@ -25,7 +25,11 @@ public class AgendaProduccion {
     public int getFilas() { return FILAS; }
     public int getColumnas() { return COLUMNAS; }
 
-    
+    public String getTurno(int fila) { return turnos[fila - 1]; }
+
+    public String getDia(int columna) { return dias[columna - 1]; }
+
+
     public boolean posicionValida(int fila, int columna) {
         return fila >= 1 && fila <= FILAS && columna >= 1 && columna <= COLUMNAS;
     }

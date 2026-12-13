@@ -36,5 +36,11 @@ public class Accesorio extends Producto {
         return new String[]{"Sublimación", "DTF"};
     }
 
+    @Override
+    public String categoria() { return "Accesorio"; }
+
+    @Override
+    public String variante() { return material; }
+
 
 }

@@ -1,5 +1,8 @@
 package Entidades;
-public class Proveedor {
+
+import Persistencia.Persistible;
+
+public class Proveedor implements Persistible {
     private String nombre;
     private String telefono;
     private String correo;
@@ -24,6 +27,13 @@ public class Proveedor {
     public String getSuministra() { return suministra; }
     public void setSuministra(String suministra) { this.suministra = suministra; }
 
+    @Override
+    public String toCSV() {
+        return limpiar(nombre) + ";" + limpiar(telefono) + ";" + limpiar(correo) + ";" + limpiar(suministra);
+    }
+    private static String limpiar(String t) {
+        return t.replace(';', ',').replace('\n', ' ');
+    }
     public String toString() {
         return "Proveedor: " + nombre
                 + "\nTeléfono: " + telefono

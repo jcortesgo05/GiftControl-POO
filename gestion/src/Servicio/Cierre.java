@@ -30,6 +30,22 @@ public class Cierre {
             ventaMayor = regalo.getTotal();
         }
     }
+    public void reiniciar() {
+        totalRegalos = 0;
+        totalUnidades = 0;
+        totalVentas = 0;
+        totalAbonos = 0;
+        totalPendiente = 0;
+        ventaMayor = 0;
+    }
+
+    public double getPromedio() {
+        double promedio = 0;
+        if (totalRegalos > 0) {
+            promedio = totalVentas / totalRegalos;
+        }
+        return promedio;
+    }
 
     public int getTotalRegalos() { return totalRegalos; }
     public int getTotalUnidades() { return totalUnidades; }

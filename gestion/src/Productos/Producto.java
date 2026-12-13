@@ -1,7 +1,9 @@
 package Productos;
 
 
-public abstract class Producto {
+import Persistencia.Persistible;
+
+public abstract class Producto implements Persistible {
     private String nombre;
     private double precioBase;
     private int stock;
@@ -39,6 +41,15 @@ public abstract class Producto {
     public abstract String detalle();
 
     public abstract String[] tecnicasDisponibles();
+
+    public abstract String categoria();
+
+    public abstract String variante();
+
+    @Override
+    public String toCSV() {
+        return categoria() + ";" + nombre.replace(';', ',') + ";" + (long) precioBase + ";" + stock + ";" + variante();
+    }
 
     public String toString() {
         String disponibilidad;

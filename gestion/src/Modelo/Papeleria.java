@@ -33,6 +33,11 @@ public class Papeleria extends Producto {
     public String[] tecnicasDisponibles() {
         return new String[]{"DTF", "Serigrafia"};
     }
+    @Override
+    public String categoria() { return "Papelería"; }
+
+    @Override
+    public String variante() { return tamano; }
    
     @Override
     public String toString() {
