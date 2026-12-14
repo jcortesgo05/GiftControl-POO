@@ -11,7 +11,8 @@ Sistema de gestión interna desarrollado para optimizar los procesos administrat
 3. Selección de tecnicas, tamaños y servicio de diseño
 4. Selección de empaque
 5. Cálculo de costos de los regalos personalizados
-6. Consulta y gestión del inventario
+6. Consulta y gestión del inventario y proveedores
+7. Sección de información util a la gestion de la empresa como reportes y agenda de producción
 
 
 ## Autores:
@@ -31,7 +32,7 @@ Sistema de gestión interna desarrollado para optimizar los procesos administrat
 4. Esperar a que el IDE cargue el proyecto y configure el JDK de Java.
 5. Abrir la carpeta `src` y localizar el archivo `Main.java`.
 6. Ejecutar el método `main` haciendo clic en el botón verde de ejecución junto al método, o haciendo clic derecho sobre `Main.java` y seleccionando **Run 'Main.main()'**.
-7. Utilizar el menú que aparece en la consola para interactuar con el programa.
+7. Utilizar la interfaz gráfica para interactuar con el programa
 
 Requisitos: Un IDE y un JDK de Java compatible con el proyecto.
 
